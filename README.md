@@ -11,4 +11,4 @@ This patch also includes autologin. You need to type in password only the first 
 Place `patch-Y` in your game's `Data` folder.
 
 ## Preview
-![snip](https://github.com/user-attachments/assets/ff24f09d-c337-488c-ab36-5816c6ead766)
+![previewGIF](https://github.com/user-attachments/assets/514ca719-03e9-46bf-8ee5-c102c215e3b2)
